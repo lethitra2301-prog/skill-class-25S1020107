@@ -15,6 +15,8 @@ def _tim_lop(ma_lop):
 
 
 def dang_ky(ma_lop, ma_sv):
+    if not ma_lop or not ma_sv:
+        return False
     target = _tim_lop(ma_lop)
     if target is None:
         return False
