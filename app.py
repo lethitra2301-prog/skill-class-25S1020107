@@ -42,6 +42,11 @@ def xem_lop():
 
 
 def chuyen_lop(ma_sv, lop_cu, lop_moi):
+    if not ma_sv or not lop_cu or not lop_moi:
+        return False
+    if lop_cu == lop_moi:
+        return False
+
     cu = _tim_lop(lop_cu)
     moi = _tim_lop(lop_moi)
     if cu is None or moi is None:
