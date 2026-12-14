@@ -29,7 +29,16 @@ def dang_ky(ma_lop, ma_sv):
 
 
 def xem_lop():
-    pass
+    tong_sv = 0
+    for item in lop:
+        so_sv = len(item["ds_sv"])
+        si_so = item["si_so"]
+        tong_sv += so_sv
+        print(
+            f"Mã lớp: {item['ma']} | Tên lớp: {item['ten']} | "
+            f"Đã đăng ký: {so_sv} | Sĩ số: {si_so}"
+        )
+    return tong_sv * HOC_PHI
 
 
 def chuyen_lop(ma_sv, lop_cu, lop_moi):
